@@ -1,7 +1,7 @@
 <img alt="Workbox Logo" src="https://developers.google.com/web/tools/workbox/images/Workbox-Logo-Grey.svg" height="75px" align="middle"/>
 
 # PWA implementation using Google's Workbox
-Using Google's Workbox for PWA implementation allows for both high levels of customization and abstraction when it comes to creating our service worker.
+Using Google's Workbox for PWA service worker implementation allows for both high levels of customization and abstraction when it comes to creating our service worker.
 ```javascript
 importScripts(
   'https://storage.googleapis.com/workbox-cdn/releases/6.1.1/workbox-sw.js'
