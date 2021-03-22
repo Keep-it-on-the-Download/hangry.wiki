@@ -2,6 +2,10 @@
 
 #### Currently Implemented
 * Geolocation
+```javascript
+navigator.geolocation.getCurrentPosition((position) => { ... })
+```
+
 * Contact Picking
 ```javascript
 const props = ['name', 'email', 'tel', 'address', 'icon'];
